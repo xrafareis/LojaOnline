@@ -1,3 +1,16 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<!-- Configurações da página e carregamento dos estilos -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ESTÁCIO GAMER - Cadastro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Cabeçalho com logo, busca e área da conta -->
+<header class="topo">
+  <a href="index.html" class="logo"><img src="img/logo.jpg" alt="ESTÁCIO GAMER" width="200" height="100"></a>
 <!-- Campo de pesquisa de produtos -->
 <div class="caixa-busca">
   <input type='text' id='searchInput' class="busca" placeholder='Estou procurando por...'>
@@ -33,8 +46,36 @@
   <a href="#" data-categoria="Teclado">TECLADO</a>
   <a href="#" data-categoria="Headset">FONES</a>
 </nav>
-
-
+<!-- Formulário principal de cadastro -->
+<main class="conteudo-principal"> 
+  <h2>CADASTRO DE NOVO USUÁRIO</h2>
+<br><br>
+<!-- Envia os dados do usuário para processamento -->
+<form action="processar_cadastro.php" method="POST">
+Nome: <input type="text" name="nome" placeholder="Digite seu nome completo" required><br><br>
+Email: <input type="email" name="email" placeholder="seuemail@exemplo.com" required><br><br>
+CPF: <input type="text" name="cpf" placeholder="000.000.000-00" maxlength="14" required><br><br>
+Data de Nascimento: <input type="date" name="data_nascimento" required><br><br>
+<!-- Seleção do gênero do usuário -->
+Gênero: <select name="genero" required>
+  <option value="">Selecione</option>
+  <option value="masculino">Masculino</option>
+  <option value="feminino">Feminino</option>
+  <option value="outro">Outro</option>
+</select><br><br>
+Senha: <input type="password" name="senha" required><br><br>
+<input type="submit" value="Cadastrar" class="botao-buscar"><br><br>
+Já possui uma conta? <a href="login.html">Faça Login</a><br><br>
+<a href="index.html">Voltar para a página inicial</a>
+</form>
+</main>
+<!-- Rodapé com informações e links úteis -->
+<footer>
+<div class="footer-container">
+<!-- Identidade visual no rodapé -->
+<div class="footer-col">
+  <img src="img/logo2.jpg" alt="Logo da Loja" class="logo">
+</div>
 <!-- Links da central de ajuda -->
 <div class="footer-col">
   <h4>Central de Ajuda</h4>
