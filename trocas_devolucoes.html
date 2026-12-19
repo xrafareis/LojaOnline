@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<!-- Configurações básicas da página e folha de estilos -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ESTÁCIO GAMER - Trocas e Devoluções</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Cabeçalho com logo, busca e acesso à conta -->
+<header class="topo">
+  <a href="index.html" class="logo"><img src="img/logo.jpg" alt="ESTÁCIO GAMER" width="200" height="100"></a>
+<!-- Campo de pesquisa de produtos -->
+<div class="caixa-busca">
+  <input type='text' id='searchInput' class="busca" placeholder='Estou procurando por...'>
+  <button class="botao-buscar" onclick='searchProducts()'>Buscar</button>
+</div>
+<!-- Links de login, cadastro e carrinho -->
+<div class="conta">
+  <strong><a href="login.html" class="conta2">Entre</a> ou <a href="cadastro.html" class="conta2">Cadastre-se</a></strong>
+  <a href="carrinho.html" class="carrinho">🛒 Carrinho</a>
+</div>
+</header>
+<!-- Navegação principal por categorias -->
+<nav class="menu">
+  <div class="menu-item">
+    <a href="#" data-categoria="">☰ TODOS OS DEPARTAMENTOS ▾</a>
+<!-- Submenu com os departamentos disponíveis -->
+    <div class="submenu">
+      <a href="#" data-categoria="Controles">Controles</a>
+      <a href="#" data-categoria="Headset">Fones</a>
+      <a href="#" data-categoria="CPU">Gabinetes</a>
+      <a href="#" data-categoria="Monitor">Monitor</a>
+      <a href="#" data-categoria="Mouse">Mouse</a>
+      <a href="#" data-categoria="Mousepad">Mousepad</a>
+      <a href="#" data-categoria="Processador">Processador</a>
+      <a href="#" data-categoria="Suporte">Suporte</a>
+      <a href="#" data-categoria="Teclado">Teclado</a>
+      <a href="#" data-categoria="Webcam">Webcam</a>
+    </div>
+  </div>
+  <a href="#" data-categoria="Processador">PROCESSADOR</a>
+  <a href="#" data-categoria="Monitor">MONITOR</a>
+  <a href="#" data-categoria="Mouse">MOUSE</a>
+  <a href="#" data-categoria="Teclado">TECLADO</a>
+  <a href="#" data-categoria="Headset">FONES</a>
+</nav>
+<!-- Conteúdo principal com as regras de troca e devolução -->
+<main class="conteudo-principal"> 
+<h2>Política de Trocas e Devoluções</h2>
+<br><br>
+<p><strong>Trocas e Devoluções</strong></p>
+<br>Olá! Aqui temos algumas dicas se precisar fazer uma troca|devolução de um dos nossos produtos.
+<br>Veja aqui os casos em que você pode precisar realizar uma troca ou devolução:
+<br><br>
+<!-- Regras para devoluções por arrependimento ou insatisfação -->
+<p><strong>Política de Devolução</strong></p>
+<br>Se você recebeu um produto e não ficou satisfeito, ele não serviu ou se arrependeu da compra, é possível fazer a solicitação de devolução para estorno em até 7 (sete) dias corridos.
+<br>Para produtos com defeito de fabricação, você tem até 90 (noventa) dias corridos para solicitar a troca.
+<br>Para solicitar a troca, basta entrar em contato conosco, informando o número do seu pedido e anexar imagens do produto que demonstrem que não houve uso.
+<br><br>
+<!-- Regras para troca de produtos diferentes ou incompletos -->
+<p><strong>Política de Troca</strong></p>
+<br>Se você recebeu um produto diferente do comprado em nosso site ou sem algum acessório, entre em contato conosco. Esta solicitação deverá ser feita no prazo máximo de 7 (sete) dias corridos após o recebimento do produto.
+<br>Para comprovar o erro, solicitamos que sejam enviadas fotos do produto recebido, bem como que seja informado o número do pedido realizado. Iremos analisar as fotografias e, comprovado o erro, iniciaremos o procedimento de troca sem custos adicionais ao cliente. Em caso de erro no tamanho, é importante fotografar também a etiqueta.
+<br><br>
+<!-- Regras para produtos com defeito de fabricação -->
+<p><strong>Defeito no produto recebido</strong></p>
+<br>Se você recebeu um produto com defeito de fabricação, entre em contato conosco. Esta solicitação deverá ser feita no prazo máximo de 90 (noventa) dias corridos após o recebimento do produto.
+<br>Para comprovar o defeito, solicitamos que sejam enviadas fotos do produto recebido, bem como que seja informado o número do pedido realizado. Iremos analisar as fotografias e, comprovado o defeito, iniciaremos o procedimento de troca sem custos adicionais ao cliente.
+<br><br>Atenção: Caso o defeito tenha sido causado por problemas na utilização ou uso indevido, a responsabilidade de reparo é totalmente do comprador.
+<br><br>
+<!-- Condições e prazos exigidos para troca ou devolução -->
+<p><strong>Condições de Troca e Devolução</strong></p>
+<br>Para que a troca ou a devolução seja efetuada, o produto deverá respeitar as seguintes exigências:
+<br><br><ul>
+  <li>não possuir sinais de uso, manchas, sujeira, suor ou deterioração da peça;</li>
+  <li>preservar a embalagem interna e etiquetas originais aplicadas à peça;</li>
+  <li>respeitar os seguintes prazos: 90 (noventa) dias corridos em caso de defeitos ou 7 (sete) dias corridos em casos de erro no pedido ou arrependimento de compra, contados a partir da data de recebimento da mercadoria;</li>
+</ul>
+<br><br>Para trocar um produto, entre em contato conosco, anexando as devidas evidências e iremos retornar com as instruções de troca no prazo de até 5 dias úteis.
+</main>
+<!-- Rodapé da página -->
+<footer>
+<div class="footer-container">
+<!-- Identidade visual no rodapé -->
+<div class="footer-col">
+  <img src="img/logo2.jpg" alt="Logo da Loja" class="logo">
+</div>
+<!-- Links da central de ajuda -->
+<div class="footer-col">
+  <h4>Central de Ajuda</h4>
+    <ul>
+      <li><a href="contato.html">Fale Conosco</a></li>
+      <li><a href="rastreio.html"">Rastrear Pedido</a></li>
+      <li><a href="trocas_devolucoes.html">Trocas e Devoluções</a></li>
+      <li><a href="faq.html">Perguntas Frequentes (FAQ)</a></li>
+    </ul>
+</div>
+<!-- Redes sociais da loja -->
+<div class="footer-col">
+  <h4>Siga-nos</h4>
+    <br><br>
+  <a href="#"><img src="img/tiktok.svg" alt="TikTok"></a>
+  <a href="#"><img src="img/facebook.png" alt="Facebook"></a>
+  <a href="#"><img src="img/youtube.png" alt="YouTube"></a>
+  <a href="#"><img src="img/instagram.png" alt="Instagram"></a>
+</div>
+<!-- Formas de pagamento aceitas -->
+<div class="footer-col">
+  <h4>Formas de Pagamento</h4>
+    <p>Aceitamos as principais formas de pagamento:</p>
+    <br><img src="img/pagamentos.png" alt="Formas de Pagamento" width="300">
+</div>
+</div>
+<!-- Direitos autorais -->
+<div class="footer-bottom">
+  <p>&copy; 2026 Estácio Gamer - Todos os direitos reservados.</p>
+</div>
+</footer>
+<!-- Carrega os scripts gerais da página -->
+<script src='scripts.js'></script>
+</body>
+</html>
